@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Amigo FDJ - Replica</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Amigo FDJ — Replica</h1>
+        <p class="lead">
+          Pick <strong>exactly 7</strong> numbers and press
+          <strong>Draw Numbers</strong>.
+        </p>
+      </header>
+
+      <section class="controls">
+        <div class="status">
+          <div>Selected: <span id="selected-count">0</span>/7</div>
+          <div id="message" class="message" aria-live="polite"></div>
+        </div>
+
+        <div class="buttons">
+          <button id="draw-button" disabled>Draw Numbers</button>
+          <button id="playagain-button">Play Again</button>
+        </div>
+
+        <div class="timer" id="timer">
+          Next draw in: <span id="timer-display">--:--</span>
+        </div>
+      </section>
+
+      <main>
+        <section class="grid-wrap">
+          <div id="grid" class="grid" aria-label="Number grid"></div>
+        </section>
+
+        <section class="results">
+          <div class="drawn">
+            <h3>Drawn Numbers</h3>
+            <div class="drawed-lists">
+              <div>
+                Blue (Main): <span id="draw-blue" class="chip-list"></span>
+              </div>
+              <div>
+                Yellow (Bonus): <span id="draw-yellow" class="chip-list"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="outcome">
+            <h3>Outcome</h3>
+            <div>Matches: <span id="matches">0</span></div>
+            <div>Prize: <span id="prize">€0</span></div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <small>All client-side. No server required.</small>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
